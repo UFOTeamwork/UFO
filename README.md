@@ -2,7 +2,7 @@
 
 > Danning Zhang, Yijing Lin,  Zhuang, Mengqi Huang, Shaojin Wu, Shancheng Fang, Zhendong Mao
 
-💻 [GitHub](https://github.com/UFOTeamwork/UFO) | 🤗 [Hugging Face](https://huggingface.co/datasets/UFOTeamwork/UFO-Bench) | 📰 [Paper]()
+💻 [GitHub](https://github.com/UFOTeamwork/UFO) | 🤗 [Hugging Face](https://huggingface.co/datasets/UFOTeamwork/UFO-Bench) | 📰 [Paper](https://arxiv.org/abs/2609.12397)
 
 **Overall framework of UFO.** UFO performs fine-grained multi-modal evaluation through a four-stage **Chain-of-Evaluation** pipeline. First, **Atomic Evaluation Units (AEUs)** are generated conditioned on the visual and textual inputs. Each AEU is then assigned a **modality-relevance class**. Subsequently, UFO qualifies the alignment of each AEU using either **Visual Question Answering (VQA)** or **function calls**. Finally, **adaptive importance weights** aggregate AEU-level scores into a holistic **UFO Score**.
 
